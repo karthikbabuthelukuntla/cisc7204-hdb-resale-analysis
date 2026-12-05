@@ -1,0 +1,4 @@
+dataset,rows,columns,missing_cells,exact_duplicate_rows
+Resale,244005,11,0,318
+Property,13392,24,0,0
+Price index,147,2,0,0

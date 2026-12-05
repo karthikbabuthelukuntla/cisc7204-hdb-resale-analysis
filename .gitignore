@@ -1,0 +1,23 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and credentials (none present; kept out by default)
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+
+# Large files: GitHub rejects files over 100 MB (none here; largest is 24 MB)
+*.zip

@@ -1,0 +1,24 @@
+{
+  "project": "CISC7204 Class C Team 03 \u2014 HDB Resale Price Analysis",
+  "raw_resale_rows": 244005,
+  "cleaned_resale_rows": 243687,
+  "analysis_2024_2025_rows": 52888,
+  "analysis_4_room_rows": 22817,
+  "generated_files": [
+    "visuals/RQ1_town_median_price_per_sqm.png",
+    "visuals/RQ2_flat_type_median_resale_price.png",
+    "visuals/RQ3_floor_area_vs_resale_price.png",
+    "visuals/RQ4_lease_median_price_per_sqm.png",
+    "visuals/RQ4_lease_price_distribution.png",
+    "visuals/RQ5_flat_type_price_trends.png",
+    "visuals/Context_resale_price_index.png",
+    "results/data_quality_summary.csv",
+    "results/rq1_town_summary.csv",
+    "results/rq2_flat_type_summary.csv",
+    "results/rq3_correlation.csv",
+    "results/rq4_lease_summary.csv",
+    "results/rq5_monthly_flat_type_price_per_sqm.csv",
+    "results/rq5_monthly_flat_type_price_per_sqm_3m_rolling.csv"
+  ],
+  "status": "All analytical outputs generated and verified"
+}
